@@ -10,7 +10,7 @@
 
 ## Модуль get_data_from_json.py
 
-Создает возможности редактирования добавления и удаления файлов на уровне json
+Создает возможности редактирования добавления и удаления файлов на уровне json/
 Классы EmployerFromJson, VacanciesFromJson, VacancyFromJson
 
 ## Модуль database.py
